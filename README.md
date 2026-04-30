@@ -194,30 +194,3 @@ streamlit run app.py
 http://localhost:8501
 ```
 
-## Быстрая техническая проверка проекта
-
-Для проверки корректности исходных файлов:
-
-```bash
-python -m py_compile app.py analysis_and_model.py presentation.py
-```
-
-Для полной проверки запуска с нуля:
-
-```bash
-cd /tmp
-rm -rf vkr_test
-
-git clone https://github.com/rashidtalipov/vkr-insurance-claim-cost-prediction.git vkr_test
-cd vkr_test
-
-python3 -m venv .venv
-source .venv/bin/activate
-
-pip install -r requirements.txt
-python -m py_compile app.py analysis_and_model.py presentation.py
-
-streamlit run app.py
-```
-
-
